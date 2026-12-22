@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">DevGuard</string>
+    <string name="tile_banking_mode_label">Banking Mode</string>
+    <string name="tile_banking_mode_on">Active</string>
+    <string name="tile_banking_mode_off">Off</string>
+    <string name="tile_banking_mode_unavailable">Permission Needed</string>
+    <string name="fgs_channel_name">Protection Monitor</string>
+    <string name="fgs_channel_desc">Shows when DevGuard is actively monitoring protected apps or accessibility services</string>
+    <string name="fgs_notification_title">DevGuard Monitor Active</string>
+    <string name="fgs_special_use_subtype">User-configured foreground app monitoring to temporarily disable developer debugging options and monitor selected accessibility services.</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_copy_command">Copy ADB command</string>
+    <string name="cd_refresh">Refresh status</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search apps</string>
+    <string name="cd_info">Details</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_shield_status">Protection status indicator</string>
+</resources>
