@@ -58,7 +58,7 @@ adb shell pm grant com.sham.devguard.debug android.permission.WRITE_SECURE_SETTI
 ## Building & Running Locally
 
 ### Prerequisites
-- [Android Studio](https://developer.android.com/studio) (recommended) or JDK 17+ with Android SDK (`compileSdk 37`)
+- [Android Studio](https://developer.android.com/studio) (recommended) or JDK 21+ with Android SDK (`compileSdk 37`)
 
 ### Steps
 1. Clone this repository and open it in **Android Studio**.
