@@ -35,10 +35,10 @@ After installing DevGuard, grant `WRITE_SECURE_SETTINGS` from a computer with AD
 
 ```bash
 # Release build
-adb shell pm grant com.devguard.app android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant com.sham.devguard android.permission.WRITE_SECURE_SETTINGS
 
 # Debug build
-adb shell pm grant com.devguard.app.debug android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant com.sham.devguard.debug android.permission.WRITE_SECURE_SETTINGS
 ```
 
 *(Note: Some OEMs such as Xiaomi/MIUI/HyperOS also require enabling **"USB debugging (Security settings)"** in Developer Options before ADB can grant `WRITE_SECURE_SETTINGS`.)*
@@ -89,7 +89,7 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 
 ## Google Play Store Publishing
 
-1. Set your unique `applicationId` in [app/build.gradle.kts](app/build.gradle.kts) (currently `com.devguard.app`) and update `versionCode` / `versionName` for each release.
+1. Verify your `applicationId` in [app/build.gradle.kts](app/build.gradle.kts) (`com.sham.devguard`) and update `versionCode` / `versionName` for each release.
 2. Copy [keystore.properties.example](keystore.properties.example) to `keystore.properties` (gitignored) with your upload keystore credentials.
 3. Build a signed Android App Bundle (`.aab`):
    ```bash

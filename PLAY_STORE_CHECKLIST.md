@@ -3,7 +3,7 @@
 Use this checklist before submitting **DevGuard** to Google Play Console.
 
 ## 1. App Identity & Signing
-- [ ] **Unique `applicationId`:** Update `applicationId` in `app/build.gradle.kts` from `com.devguard.app` to your own unique reverse-domain package ID before your **first** Play Store upload (it cannot be changed later).
+- [ ] **Unique `applicationId`:** `app/build.gradle.kts` is set to `com.sham.devguard` (ensure this is final before your **first** Play Store upload, as it cannot be changed later).
 - [ ] **Versioning:** Increment `versionCode` and `versionName` in `app/build.gradle.kts` for every release.
 - [ ] **Upload Keystore:** Generate a release keystore (`keytool -genkey -v -keystore upload-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`) and configure `keystore.properties` (copy from `keystore.properties.example`). **Never commit `.jks` or `keystore.properties`.**
 - [ ] **Play App Signing:** Opt in to Google Play App Signing when creating the app in Play Console.

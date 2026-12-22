@@ -17,8 +17,7 @@ android {
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    // TODO: Set your unique reverse-domain applicationId before publishing to Google Play.
-    applicationId = "com.devguard.app"
+    applicationId = "com.sham.devguard"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
